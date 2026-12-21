@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Färdtjänst i stockholm län</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" aria-current="page">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html">Ansök om färdtjänst</a></li>
+              </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="innehall">
+        <section>
+            <h1>Färdtjänst i stockholm län</h1>
+            <p>Här kan du ansöka om färdtjänst, boka resor och se dina bokade resor.</p>
+
+            <div class="buttons">
+                <a class="btn btn-1" href="boka.html">Boka resa</a>
+                <a class="btn btn-2" href="ansok.html">Ansök om färdtjänst</a>
+                <a class="btn btn-3" href="mina-resor.html">Mina resor</a>
+            </div>
+        </section>
+
+        <section class="steps" id="so-fungerar">
+            <h2>Så fungerar färdtjänst</h2>
+            <ol class="steps-list">
+                <li>
+                    <h3>1. Ansök om tillstånd</h3>
+                    <p>Du ansöker om färdtjänst om du har en funktionsnedsättning som gör det svårt att resa på egen
+                        hand.</p>
+                </li>
+
+                <li>
+                    <h3>2. Boka din resa</h3>
+                    <p>När du har fått tillstånd bokar du resor här, i förväg.</p>
+                </li>
+
+                <li>
+                    <h3>3. Res</h3>
+                    <p>Du får en bekräftelse och blir hämtad där du bor.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="hjalp">
+            <h2>Behöver du hjälp?</h2>
+            <p>Ring oss på 08-000 00 00 eller läs mer under <a href="#so-fungerar">Så fungerar färdtjänst</a>.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+    
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bekräftelse</title>
+    <link rel="stylesheet" href="css/boka.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="innehall-b">
+        <div class="check" aria-hidden="true">✓</div>
+        <h1>Din resa är bokad</h1>
+        <p>Vi har skickat en bekräftelse via sms. Du hittar resan under Mina resor.</p>
+        <div class="box">
+            <p><strong><span id="s-datum">torsdag 24 december 2026</span> kl. <span
+                        id="s-tid">14.00</span></strong><br><span id="s-fran">Storgatan 12, Stockholm</span> till <span
+                    id="s-till">Sveavägen 40, Stockholm</span></p>
+        </div>
+
+        <div class="buttons">
+            <a class="btn-1" id="boka-link" href="mina-resor.html">Se mina resor</a>
+            <a class="btn-3" href="boka.html">Boka en till resa</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>

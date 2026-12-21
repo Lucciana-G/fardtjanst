@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regler och priser</title>
+    <link rel="stylesheet" href="css/boka.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="innehall">
+        <h1>Regler och priser</h1>
+        <p>Här får du en kort översikt över hur färdtjänst fungerar i Stockholms län.</p>
+
+        <section class="info-section">
+            <h2>Vem kan få färdtjänst?</h2>
+            <p>Du kan få färdtjänst om du har en funktionsnedsättning som gör det svårt att resa på egen hand eller med
+                kollektivtrafik. Funktionsnedsättningen ska finnas i mer än tre månader.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Tillstånd</h2>
+            <p>Du behöver ett tillstånd för att kunna resa med färdtjänst. Det gäller för en viss period eller tills
+                vidare. Tillståndet kan ha regler om till exempel hur många resor du får göra och om du ska ha en
+                ledsagare med dig.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Så fungerar resorna</h2>
+            <ul>
+                <li>Du bokar din resa i förväg.</li>
+                <li>Du får ofta dela färdtjänstbilen med andra.</li>
+                <li>En ledsagare är en person som hjälper dig under resan.</li>
+                <li>Resor som du kan göra med SL är kostnadsfria om du har färdtjänstkort.</li>
+            </ul>
+        </section>
+
+        <section class="info-section">
+            <h2>Priser</h2>
+            <p>Vad en färdtjänstresa kostar varierar. Du betalar en egenavgift, och den kan se olika ut mellan kommuner
+                och regioner. Aktuella avgifter hittar du på <a
+                    href="https://fardtjansten.regionstockholm.se/">Färdtjänstens webbplats</a>.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Om du inte håller med om ett beslut</h2>
+            <p>Du kan överklaga ett beslut om färdtjänst till förvaltningsrätten.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Källor</h2>
+            <p>Lag (1997:736) om färdtjänst och 1177.se. Fiktiv prototyp, gjord som skolprojekt.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="Snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>

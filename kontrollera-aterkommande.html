@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontrollera uppgifter, återkommande resa</title>
+    <link rel="stylesheet" href="css/boka.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="innehall">
+        <h1>Kontrollera dina uppgifter</h1>
+        <p>Kontrollera att allt stämmer innan du bokar.</p>
+        <dl class="summary">
+            <div>
+                <dt>Från</dt>
+                <dd><span id="s-fran">Kungsgatan 5, Stockholm</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> från</span></a></dd>
+            </div>
+            <div>
+                <dt>Till</dt>
+                <dd><span id="s-till">Universitetet, Frescati</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> till</span></a></dd>
+            </div>
+            <div>
+                <dt>Dagar</dt>
+                <dd><span id="s-dagar">måndag, onsdag, torsdag</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> dagar</span></a></dd>
+            </div>
+            <div>
+                <dt>Från och med</dt>
+                <dd><span id="s-fran-datum">måndag 21 december 2026</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> från och med</span></a></dd>
+            </div>
+            <div>
+                <dt>Till och med</dt>
+                <dd><span id="s-till-datum">onsdag 31 mars 2027</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> till och med</span></a></dd>
+            </div>
+            <div>
+                <dt>Tid</dt>
+                <dd><span id="s-tid">08.00</span> <a href="aterkommande.html">Ändra<span class="visually-hidden">
+                            tid</span></a></dd>
+            </div>
+            <div>
+                <dt>Returresa</dt>
+                <dd><span id="s-retur">18:00</span> <a href="aterkommande.html">Ändra<span class="visually-hidden">
+                            returresa</span></a></dd>
+            </div>
+            <div>
+                <dt>Hjälpmedel</dt>
+                <dd><span id="s-hjalpmedel">Elrullstol</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> hjälpmedel</span></a></dd>
+            </div>
+            <div>
+                <dt>Ledsagare</dt>
+                <dd><span id="s-ledsagare">Nej</span> <a href="aterkommande.html">Ändra<span class="visually-hidden">
+                            ledsagare</span></a></dd>
+            </div>
+            <div>
+                <dt>Meddelande</dt>
+                <dd><span id="s-meddelande">Inget meddelande</span> <a href="aterkommande.html">Ändra<span
+                            class="visually-hidden"> meddelande</span></a></dd>
+            </div>
+        </dl>
+        <div class="buttons">
+            <a class="btn-1" id="boka-link" href="bekraftelse-aterkommande.html">Boka resan</a>
+            <a class="btn-3" href="aterkommande.html">Tillbaka</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>

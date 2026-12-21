@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka återkommande resa</title>
+    <link rel="stylesheet" href="css/boka.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html" aria-current="page">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="innehall">
+        <h1>Boka en återkommande resa</h1>
+        <nav aria-label="Typ av resa">
+            <ul class="switch">
+                <li><a href="boka.html">Enstaka resa</a></li>
+                <li><a href="aterkommande.html" aria-current="page">Återkommande resa</a></li>
+            </ul>
+        </nav>
+
+        <p class="info">Resan bokas varje vecka på de dagar du väljer. Du kan ändra eller avboka en enskild resa senare.
+        </p>
+
+        <form action="kontrollera-aterkommande.html" method="get" class="form">
+            <div class="field">
+                <label for="from">Från:</label>
+                <span class="hint" id="from-hint">Du kan ändra adressen.</span>
+                <input type="text" id="from" name="from" placeholder="Storgatan 12, Stockholm" autocomplete="on"
+                    aria-describedby="from-hint">
+            </div>
+
+            <div class="field">
+                <label for="till">Till:</label>
+                <span class="hint" id="till-hint">Skriv gatuadress och ort.</span>
+                <input type="text" id="till" name="till" placeholder="Till:" aria-describedby="till-hint">
+            </div>
+            <fieldset>
+                <legend>Vilka dagar vill du resa? *</legend>
+                <div class="choice"><input type="checkbox" id="dag-mon" name="dag" value="mon"><label
+                        for="dag-mon">Måndag</label></div>
+                <div class="choice"><input type="checkbox" id="dag-tis" name="dag" value="tis"><label
+                        for="dag-tis">Tisdag</label></div>
+                <div class="choice"><input type="checkbox" id="dag-ons" name="dag" value="ons"><label
+                        for="dag-ons">Onsdag</label></div>
+                <div class="choice"><input type="checkbox" id="dag-tors" name="dag" value="tors"><label
+                        for="dag-tors">Torsdag</label></div>
+                <div class="choice"><input type="checkbox" id="dag-fre" name="dag" value="fre"><label
+                        for="dag-fre">Fredag</label></div>
+                <div class="choice"><input type="checkbox" id="dag-lor" name="dag" value="lor"><label
+                        for="dag-lor">Lördag</label></div>
+                <div class="choice"><input type="checkbox" id="dag-son" name="dag" value="son"><label
+                        for="dag-son">Söndag</label></div>
+            </fieldset>
+
+            <div class="field">
+                <label for="fran-datum">Från och med:</label>
+                <span class="hint" id="fran-datum-hint">Första dagen resan gäller.</span>
+                <input type="date" id="fran-datum" name="fran-datum" aria-describedby="fran-datum-hint">
+            </div>
+
+            <div class="field">
+                <label for="till-datum">Till och med:</label>
+                <span class="hint" id="till-datum-hint">Sista dagen resan gäller.</span>
+                <input type="date" id="till-datum" name="till-datum" aria-describedby="till-datum-hint">
+            </div>
+
+            <div class="field">
+                <label for="tid">Tid:</label>
+                <span class="hint" id="tid-hint">Skriv klockslaget med siffror, till emepel 14:00.</span>
+                <input type="time" id="tid" name="tid" aria-describedby="tid-hint">
+            </div>
+
+            <div class="field">
+                <label for="retur">Tid för returresa (frivilligt)</label>
+                <span class="hint" id="retur-hint">Fyll i om du vill åka hem igen samma dagar. Lämna tomt om du inte
+                    behöver någon returresa.
+                </span>
+                <input type="time" id="retur" name="retur" aria-describedby="retur-hint">
+            </div>
+
+            <div class="field">
+                <label for="meddelande">Meddelande till föraren(frivilligt):</label>
+                <span class="hint" id="meddelande-hint">Till exemepl vilken port du står vid.</span>
+                <textarea id="meddelande" name="meddelande" rows="4" aria-describedby="meddelande-hint"></textarea>
+            </div>
+
+            <fieldset>
+                <legend>Vilka hjälpmedel reser du med?</legend>
+                <div class="choice"><input type="checkbox" id="hj-rollator" name="hjalpmedel" value="rollator"><label
+                        for="hj-rollator">Rollator</label></div>
+
+                <div class="choice"><input type="checkbox" id="hj-manuell" name="hjalpmedel" value="manuell"><label
+                        for="hj-manuell">Manuell rullstol</label></div>
+
+                <div class="choice"><input type="checkbox" id="hj-el" name="hjalpmedel" value="el"><label
+                        for="hj-el">Elrullstol</label></div>
+
+                <div class="choice"><input type="checkbox" id="hj-inget" name="hjalpmedel" value="inget"><label
+                        for="hj-inget">Inget hjälpmedel</label></div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Reser du med ledsagare?</legend>
+                <div class="choice"><input type="radio" id="led-ja" name="ledsagare" value="ja"><label
+                        for="led-ja">Ja</label></div>
+
+                <div class="choice"><input type="radio" id="led-nej" name="ledsagare" value="nej" checked><label
+                        for="led-nej">Nej</label></div>
+            </fieldset>
+
+            <a href="kontrollera-aterkommande.html" class="btn btn-primary">Kontrollera din resa</a>
+        </form>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>

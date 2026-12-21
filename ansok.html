@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansök om färdtjänst</title>
+    <link rel="stylesheet" href="css/boka.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html" aria-current="page">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="innehall">
+        <h1>Ansök om färdtjänst</h1>
+        <p>Du kan få färdtjänst om du har en funktionsnedsättning som gör det svårt att resa på egen hand eller med kollektivtrafik.</p>
+
+        <section class="info-section">
+            <h2>Innan du ansöker</h2>
+            <ul>
+                <li>Funktionsnedsättningen ska finnas i mer än tre månader.</li>
+                <li>I Stockholms län börjar du med att kontakta din läkare, som kan utfärda ett intyg om du har behov av färdtjänst.</li>
+                <li>Du kan ta med en ledsagare om du behöver hjälp under resan.</li>
+            </ul>
+        </section>
+
+        <section class="info-section">
+            <h2>Så ansöker du</h2>
+            <p>Ansökan görs hos Färdtjänsten i Region Stockholm. Tryck på knappen nedan, så kommer du till deras webbplats.</p>
+            <a class="btn btn-primary" href="https://fardtjansten.regionstockholm.se/">Ansök om färdtjänst</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="Snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+</html>

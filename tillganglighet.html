@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tillgänglighetsredogörelse</title>
+    <link rel="stylesheet" href="css/boka.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <a class="brand" href="index.html">Färdtjänst</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="huvudmeny">Meny</button>
+
+            <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Hem</a></li>
+                    <li class="nav-item"><a href="boka.html">Boka resa</a></li>
+                    <li class="nav-item"><a href="mina-resor.html">Mina resor</a></li>
+                    <li class="nav-item"><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="innehall">
+        <h1>Tillgänglighetsredogörelse för färdtjänstens webbplats</h1>
+        <p>Region Stockholm vill att alla ska kunna använda den här webbplatsen. Här beskriver vi hur tillgänglig
+            webbplatsen är. Webbplatsen är en fiktiv prototyp, gjord som skolprojekt.</p>
+
+        <section class="info-section">
+            <h2>Hur tillgänglig är webbplatsen?</h2>
+            <p>Webbplatsen är delvis förenlig med lagen om tillgänglighet till digital offentlig service. Kraven kommer
+                från standarden WCAG 2.1 nivå AA. Vi har inte kunnat testa allt, och därför kan det finnas brister som
+                vi inte har hittat.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Så har vi testat</h2>
+            <ul>
+                <li>Koden är kontrollerad med W3C:s validatorer för HTML och CSS, utan fel eller varningar.</li>
+                <li>Automatiska tester med WAVE och Lighthouse. WAVE hittade inga fel, och Lighthouse gav 100 av 100 för
+                    tillgänglighet.</li>
+                <li>Webbplatsen har testats med tangentbord, och med zoom till 200 % och ett smalt fönster.</li>
+                <li>Färgkontrasterna är kontrollerade och uppfyller kraven för nivå AA.</li>
+            </ul>
+        </section>
+
+        <section class="info-section">
+            <h2>Innehåll som inte är tillgängligt</h2>
+            <ul>
+                <li>Webbplatsen är inte testad med skärmläsare. Det kan därför finnas brister som vi inte känner till.
+                </li>
+                <li>Datum- och tidfälten använder webbläsarens egna kontroller, som ser olika ut och fungerar olika i
+                    olika webbläsare.</li>
+                <li>Länken till att ansöka om färdtjänst leder till en annan webbplats, som inte omfattas av den här
+                    redogörelsen.</li>
+            </ul>
+        </section>
+
+        <section class="info-section">
+            <h2>Meddela brister</h2>
+            <p>Hittar du något som inte fungerar, eller behöver du innehållet i ett annat format? Kontakta oss via <a
+                    href="kontakt.html">kontaktsidan</a>, så hjälper vi dig.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Anmäl brister till tillsynsmyndigheten</h2>
+            <p>Om du inte är nöjd med svaret kan du anmäla bristerna till Myndigheten för digital förvaltning (DIGG),
+                som granskar att kraven följs. Du hittar information på <a href="https://www.digg.se/">digg.se</a>.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Senast uppdaterad</h2>
+            <p>2026-12-21</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h2>Kontakta färdtjänsten</h2>
+                <p>Telefon: 08-000 00 00<br>
+                    Telefontider: vardagar 8.00-17.00<br>
+                    E-post: info@exempel.se<br>
+                    <a href="kontakt.html">Till kontaktsidan</a>
+                </p>
+            </section>
+
+            <nav aria-label="Snabblänkar">
+                <h2>Snabblänkar</h2>
+                <ul>
+                    <li><a href="index.html#so-fungerar">Om färdtjänst</a></li>
+                    <li><a href="kontakt.html">Kontakta oss</a></li>
+                    <li><a href="regler-priser.html">Regler och priser</a></li>
+                    <li><a href="ansok.html">Ansök om färdtjänst</a></li>
+                </ul>
+            </nav>
+
+            <p><a href="tillganglighet.html">Tillgänglighetsredogörelse</a><br>Fiktiv prototyp,
+                gjord som skolprojekt.</p>
+        </div>
+    </footer>
+
+    <!--Här kommer JS-kod för meny-knapp-->
+    <script>
+        //Hämtar element från DOM
+        const menubtn = document.querySelector(".menu-button");
+        const menu = document.querySelector(".site-nav");
+        //Skapar en eventlistener med funktion som öppnar och stänger menyn
+        menubtn.addEventListener("click", function () {
+            menu.classList.toggle("open")
+        });
+    </script>
+</body>
+
+</html>
