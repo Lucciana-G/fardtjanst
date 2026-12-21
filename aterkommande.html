@@ -34,7 +34,9 @@
             </ul>
         </nav>
 
-        <p class="info">Resan bokas varje vecka på de dagar du väljer. Du kan ändra eller avboka en enskild resa senare.
+        <p class="info">Resan bokas varje vecka på de dagar du väljer. Du kan ändra eller avboka en enskild resa
+            senare.<br><br>Exempel: Du vill åka varje måndag och torsdag mellan 21 december och 31 mars. Välj då måndag
+            och torsdag, första dagen 21 december och sista dagen 31 mars.
         </p>
 
         <form action="kontrollera-aterkommande.html" method="get" class="form">
@@ -69,14 +71,15 @@
             </fieldset>
 
             <div class="field">
-                <label for="fran-datum">Från och med:</label>
-                <span class="hint" id="fran-datum-hint">Första dagen resan gäller.</span>
+                <label for="fran-datum">Första resdagen:</label>
+                <span class="hint" id="fran-datum-hint">Det datum då den allra första resan ska vara. Du väljer
+                    veckodagarna ovan.</span>
                 <input type="date" id="fran-datum" name="fran-datum" aria-describedby="fran-datum-hint">
             </div>
 
             <div class="field">
-                <label for="till-datum">Till och med:</label>
-                <span class="hint" id="till-datum-hint">Sista dagen resan gäller.</span>
+                <label for="till-datum">Sista resdagen:</label>
+                <span class="hint" id="till-datum-hint">Det datum då den allra sista resan ska vara.</span>
                 <input type="date" id="till-datum" name="till-datum" aria-describedby="till-datum-hint">
             </div>
 
