@@ -260,9 +260,7 @@ legend {
     font-size: 0.875rem;
 }
 
-input[type="text"],
-input[type="date"],
-input[type="time"] {
+input[type="text"]{
     width: 100%;
     min-height: 3rem;
     padding: 0.75rem;
@@ -271,8 +269,23 @@ input[type="time"] {
     background: var(--vit);
     border: 2px solid #646e72;
     border-radius: 0.5rem;
-    margin-inline: auto;
+}
+
+
+input[type="date"],
+input[type="time"] {
+    min-height: 3rem;
+    padding: 0.75rem;
+    font: inherit;
+    color: var(--svart);
+    background: var(--vit);
+    border: 2px solid #646e72;
+    border-radius: 0.5rem;
+    display: block;
+    max-width: 100%;
     min-width: 0;
+    box-sizing: border-box;
+    appearance: none;
 }
 
 fieldset {
