@@ -399,21 +399,27 @@ textarea {
 /* Reskort på Mina resor */
 .cards {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     width: 100%;
     max-width: 48rem;
+    margin-inline: auto;
+    min-width: 0;
     text-align: left;
 }
 
 .card {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
     background: var(--vit);
     border: 1px solid #646e72;
     border-radius: 0.5rem;
     padding: 1rem;
     display: grid;
     gap: 0.5rem;
+    overflow-wrap: anywhere;
 }
-
 .card h2,
 .card p {
     margin: 0;
@@ -438,6 +444,7 @@ textarea {
 
 .card-buttons {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: 0.5rem;
 }
