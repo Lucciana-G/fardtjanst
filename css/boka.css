@@ -239,12 +239,17 @@ main {
     display: grid;
     gap: 1.25rem;
     max-width: 36rem;
+    width: 100%;
+    min-width: 0;
 }
 
 .field {
     display: grid;
     gap: 0.25rem;
+    width: 100%;
+    min-width: 0;
 }
+
 
 label,
 legend {
